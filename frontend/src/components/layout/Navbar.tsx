@@ -192,7 +192,7 @@ export function Navbar({ fluid = false }: NavbarProps = {}) {
         {/* Logo */}
         <Link to="/dashboard" className="flex items-center gap-2 mr-6">
           <img src="/logo.png" alt="OpenAlgo" className="h-8 w-8" />
-          <span className="hidden font-semibold sm:inline-block">OpenAlgo</span>
+          <span className="hidden font-semibold sm:inline-block">Bolpu</span>
         </Link>
 
         {/* Desktop Navigation: text tabs, the current page underlined on the
