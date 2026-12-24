@@ -23,6 +23,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select'
+import { SafetyCheckNote } from './SafetyCheckNote'
 
 function savedText(key: EngineKeyState): string {
   if (key.readable === false) return `${key.provider}: saved, but it does not open on this install`
@@ -69,21 +70,20 @@ export function EngineKeys({ engine }: { engine: EngineSnapshot }) {
         Or give {engine.title} an API key here. OpenAlgo keeps it sealed and hands it only to{' '}
         {engine.title} while it runs; it is never written to {engine.title}'s own files.
       </p>
+      {engine.signed_in === false ? null : <SafetyCheckNote engine={engine} />}
       {saved.length > 0 ? (
         <ul className="space-y-1">
           {saved.map((key) => (
             <li key={key.env} className="flex flex-wrap items-center gap-2 text-sm">
               <span
-                className={
-                  key.readable === false ? 'min-w-0 flex-1 text-destructive' : 'min-w-0 flex-1'
-                }
+                className={key.readable === false ? 'min-w-0 flex-1 text-loss' : 'min-w-0 flex-1'}
               >
                 {savedText(key)}
               </span>
               <Button
                 type="button"
                 size="sm"
-                variant="outline"
+                variant="danger-outline"
                 disabled={busy}
                 onClick={() => remove.mutate(key.env)}
               >
@@ -131,7 +131,7 @@ export function EngineKeys({ engine }: { engine: EngineSnapshot }) {
         </Button>
       </form>
       {failure ? (
-        <p role="alert" className="text-sm text-destructive">
+        <p role="alert" className="text-sm text-loss">
           {failure}
         </p>
       ) : null}
