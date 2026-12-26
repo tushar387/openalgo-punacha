@@ -164,7 +164,7 @@ export function AccountControls({ variant = 'navbar' }: { variant?: 'navbar' | '
         size={switchSize}
         className={switchPlace}
         onClick={toggleMode}
-        disabled={appMode !== 'live'}
+        // disabled={appMode !== 'live'}
         title={themeToggleLabel}
         aria-label={themeToggleLabel}
       >

@@ -251,7 +251,7 @@ export default function Login() {
         >
           <div className={FORM_STACK}>
             <div className="flex flex-col items-center gap-1 text-center">
-              <img src="/logo.png" alt="Bolpu" className="mb-3 size-16" />
+              <img src="/logo.png" alt="Bolpu" className="mb-3 size-18" />
               <div className={cn(PANEL_TITLE, 'text-foreground')}>Welcome Back</div>
               <div className="text-sm leading-5 text-text-2">Sign in to your Bolpu account</div>
             </div>
@@ -400,7 +400,7 @@ export default function Login() {
               Welcome to <span className="text-foreground">Bolpu</span>
             </PlateTitle>
             <p className={LEAD}>
-              Go with Your Trading. Your Strategy. Your Edge.
+              One platform. Every market. Bolpu everywhere.
             </p>
           </div>
           {/* <div className="flex w-full flex-col items-center gap-6 lg:items-start">

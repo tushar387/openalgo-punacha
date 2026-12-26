@@ -23,7 +23,7 @@ export function SignInFrame({ children }: { children: React.ReactNode }) {
           RULE
         )}
       >
-        <img src="/logo.png" alt="" className="size-6" />
+        <img src="/logo.png" alt="" className="size-13" />
         <span className="text-base leading-6 font-semibold tracking-[-0.01em] font-stretch-[112.5%]">
           Bolpu
         </span>
