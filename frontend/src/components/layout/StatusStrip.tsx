@@ -61,11 +61,11 @@ export function StatusStrip({ className, showVersion = false }: StatusStripProps
 
       <span className="min-w-0 flex-1" />
 
-      <span className="hidden xl:inline">Open Source Algo Platform for Everyone</span>
+      <span className="hidden xl:inline">Bolpu</span>
       <Rule className="hidden xl:block" />
-      <a href="https://www.openalgo.in" target="_blank" rel="noopener noreferrer" className={LINK}>
+      {/* <a href="https://www.openalgo.in" target="_blank" rel="noopener noreferrer" className={LINK}>
         www.openalgo.in
-      </a>
+      </a> */}
       {COMMUNITY_LINKS.map((link) => (
         <a
           key={link.href}

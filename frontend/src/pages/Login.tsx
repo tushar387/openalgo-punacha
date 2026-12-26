@@ -3,10 +3,10 @@ import {
   CircleAlert,
   Eye,
   EyeOff,
-  Github,
-  Info,
+  // Github,
+  // Info,
   LogIn,
-  MessageCircle,
+  // MessageCircle,
   ShieldCheck,
 } from 'lucide-react'
 import { useEffect, useState } from 'react'
@@ -251,9 +251,9 @@ export default function Login() {
         >
           <div className={FORM_STACK}>
             <div className="flex flex-col items-center gap-1 text-center">
-              <img src="/logo.png" alt="OpenAlgo" className="mb-3 size-16" />
+              <img src="/logo.png" alt="Bolpu" className="mb-3 size-16" />
               <div className={cn(PANEL_TITLE, 'text-foreground')}>Welcome Back</div>
-              <div className="text-sm leading-5 text-text-2">Sign in to your OpenAlgo account</div>
+              <div className="text-sm leading-5 text-text-2">Sign in to your Bolpu account</div>
             </div>
             {step === 'password' ? (
               <form onSubmit={handleSubmit} className={FORM_STACK}>
@@ -397,13 +397,13 @@ export default function Login() {
         <div className="flex max-w-xl flex-1 flex-col items-center gap-6 text-center lg:items-start lg:text-left">
           <div className="flex flex-col gap-3 lg:gap-4">
             <PlateTitle className="text-text-2">
-              Welcome to <span className="text-foreground">OpenAlgo</span>
+              Welcome to <span className="text-foreground">Bolpu</span>
             </PlateTitle>
             <p className={LEAD}>
-              Your complete trading ecosystem. Chart, analyze, trade and automate, all in one place.
+              Go with Your Trading. Your Strategy. Your Edge.
             </p>
           </div>
-          <div className="flex w-full flex-col items-center gap-6 lg:items-start">
+          {/* <div className="flex w-full flex-col items-center gap-6 lg:items-start">
             <Alert className="text-left">
               <Info />
               <AlertTitle>First Time User?</AlertTitle>
@@ -430,7 +430,7 @@ export default function Login() {
                 </a>
               </Button>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </CentredSignInFrame>

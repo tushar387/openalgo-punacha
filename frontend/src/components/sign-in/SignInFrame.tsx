@@ -25,7 +25,7 @@ export function SignInFrame({ children }: { children: React.ReactNode }) {
       >
         <img src="/logo.png" alt="" className="size-6" />
         <span className="text-base leading-6 font-semibold tracking-[-0.01em] font-stretch-[112.5%]">
-          OpenAlgo
+          Bolpu
         </span>
       </header>
       <main className="flex flex-1 flex-col bg-canvas">{children}</main>

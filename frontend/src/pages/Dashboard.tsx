@@ -285,7 +285,7 @@ export default function Dashboard() {
   const quickAccessCards = [
     {
       href: '/search',
-      label: 'OpenAlgo Symbols',
+      label: 'Bolpu Symbols',
       description: 'Universal symbology across brokers',
       icon: Search,
     },
@@ -310,8 +310,8 @@ export default function Dashboard() {
     },
     {
       href: 'https://www.openalgo.in/learn',
-      label: 'OpenVarsity',
-      description: 'Learn algo trading with OpenAlgo',
+      label: 'BolpuVarsity',
+      description: 'Learn algo trading with Bolpu',
       icon: GraduationCap,
       external: true,
     },

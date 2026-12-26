@@ -33,16 +33,16 @@ export function Footer({ className }: FooterProps) {
             <span aria-hidden="true" className="hidden text-line-strong md:inline">
               |
             </span>
-            <a
+            {/* <a
               href="https://www.openalgo.in"
               className="rounded-sm font-medium text-foreground underline decoration-current/45 underline-offset-4 hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
               target="_blank"
               rel="noopener noreferrer"
             >
               www.openalgo.in
-            </a>
+            </a> */}
           </div>
-          <span>Open Source Algo Platform for Everyone</span>
+          {/* <span>Open Source Algo Platform for Everyone</span> */}
         </div>
 
         <div className="flex flex-col items-start gap-2 md:flex-row md:items-center md:gap-3">

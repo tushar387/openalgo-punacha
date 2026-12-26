@@ -13,23 +13,23 @@ export interface CommunityLink {
 }
 
 export const COMMUNITY_LINKS: readonly CommunityLink[] = [
-  { href: 'https://github.com/marketcalls/openalgo', label: 'GitHub', name: 'GitHub' },
-  {
-    href: 'https://openalgo.in/discord',
-    label: 'Discord',
-    name: 'Discord',
-    title: 'Join our Discord community',
-  },
-  {
-    href: 'https://x.com/openalgoHQ',
-    label: 'X',
-    name: 'X (Twitter)',
-    title: 'Follow us on X',
-  },
-  {
-    href: 'https://www.youtube.com/@openalgo',
-    label: 'YouTube',
-    name: 'YouTube',
-    title: 'Subscribe to our YouTube channel',
-  },
+  // { href: 'https://github.com/marketcalls/openalgo', label: 'GitHub', name: 'GitHub' },
+  // {
+  //   href: 'https://openalgo.in/discord',
+  //   label: 'Discord',
+  //   name: 'Discord',
+  //   title: 'Join our Discord community',
+  // },
+  // {
+  //   href: 'https://x.com/openalgoHQ',
+  //   label: 'X',
+  //   name: 'X (Twitter)',
+  //   title: 'Follow us on X',
+  // },
+  // {
+  //   href: 'https://www.youtube.com/@openalgo',
+  //   label: 'YouTube',
+  //   name: 'YouTube',
+  //   title: 'Subscribe to our YouTube channel',
+  // },
 ]

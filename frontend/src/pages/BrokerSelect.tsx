@@ -1,5 +1,10 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
-import { BookOpen, Info, Search, Settings } from 'lucide-react'
+import {
+  // BookOpen, 
+  Info,
+  Search,
+  Settings
+} from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router'
 import {
@@ -36,7 +41,7 @@ const CONTROL = 'h-11 md:h-9 xl:h-8'
 const CARD_ACTION = cn(CONTROL, 'w-full')
 
 /**
- * Select Broker, a card per broker, as OpenAlgo Desktop has it.
+ * Select Broker, a card per broker, as Bolpu Desktop has it.
  *
  * Keys can be saved for many brokers; one broker is logged in at a time.
  * "Login with" asks the server to start the sign-in (the broker's own site,
@@ -59,7 +64,7 @@ const DATA_SUBSCRIPTION_NOTE: Record<string, string> = {
  */
 const LOGIN_ERRORS: Record<string, string> = {
   login_not_started:
-    'This broker login was not started from OpenAlgo, or it took longer than 10 minutes. Start the broker login again.',
+    'This broker login was not started from Bolpu, or it took longer than 10 minutes. Start the broker login again.',
   form_expired: 'This login form has expired. Reload the page and try again.',
   broker_unavailable:
     'This broker could not be logged in to right now. Check its keys under Broker Configuration, then try again.',
@@ -75,7 +80,7 @@ const LOGIN_ERRORS: Record<string, string> = {
   // A sign-out on any device, or a password change, while this broker login
   // was at the broker's site.
   signed_out:
-    'Your OpenAlgo sign-in ended while this broker login was in progress. Sign in and log in to the broker again.',
+    'Your Bolpu sign-in ended while this broker login was in progress. Sign in and log in to the broker again.',
 }
 const LOGIN_FAILED = 'The broker login did not complete. Try again.'
 
@@ -270,12 +275,12 @@ export default function BrokerSelect() {
                 Broker Configuration
               </Link>
             </Button>
-            <Button asChild variant="ghost" className={cn(CONTROL, 'text-text-2')}>
+            {/* <Button asChild variant="ghost" className={cn(CONTROL, 'text-text-2')}>
               <a href="https://docs.openalgo.in" target="_blank" rel="noopener noreferrer">
                 <BookOpen />
                 Documentation
               </a>
-            </Button>
+            </Button> */}
             <BrokerAuthSignOut className={cn(CONTROL, 'justify-center')} />
           </div>
         </div>
@@ -323,10 +328,10 @@ export default function BrokerSelect() {
                 className={cn(
                   'relative min-w-0 gap-3 p-4',
                   compact &&
-                    'max-md:grid max-md:grid-cols-[minmax(0,1fr)_auto] max-md:items-end max-md:gap-x-4',
+                  'max-md:grid max-md:grid-cols-[minmax(0,1fr)_auto] max-md:items-end max-md:gap-x-4',
                   // The logged-in broker is the current thing: a 2px accent rule at its left.
                   broker.active &&
-                    'before:absolute before:inset-y-0 before:left-0 before:w-0.5 before:bg-brand'
+                  'before:absolute before:inset-y-0 before:left-0 before:w-0.5 before:bg-brand'
                 )}
               >
                 <div className="flex items-center justify-between gap-2 max-md:col-span-2">

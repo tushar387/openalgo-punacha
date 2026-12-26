@@ -161,8 +161,7 @@ export default function Setup() {
               Initial <span className="text-foreground">Setup</span>
             </PlateTitle>
             <p className={LEAD}>
-              Welcome to OpenAlgo! Create your administrator account to get started with algorithmic
-              trading. This account will have full access to manage the platform.
+              Welcome to Bolpu! Set up your account and build your own trading workspace.
             </p>
           </div>
           <Alert>

@@ -33,7 +33,7 @@ export function BrandMark({
           aria-hidden={readWordmark ? undefined : true}
           className={cn(WORDMARK, wordmarkClassName)}
         >
-          OpenAlgo
+          Bolpu
         </span>
       )}
     </>
