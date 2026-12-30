@@ -29,9 +29,9 @@ export function PublicHeader({ page }: { page: PublicPage }) {
             to="/"
             className="flex items-center gap-2 rounded-md px-2.5 py-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:px-0"
           >
-            <img src="/logo.png" alt="OpenAlgo" className="size-6" />
+            <img src="/logo.png" alt="Bolpu" className="size-6" />
             <span className="hidden text-lg leading-7 font-semibold tracking-[-0.02em] font-stretch-[112.5%] sm:inline">
-              OpenAlgo
+              Bolpu
             </span>
           </Link>
 
@@ -73,12 +73,11 @@ export function PublicHeader({ page }: { page: PublicPage }) {
         </div>
 
         <div className="flex items-center gap-1 md:gap-2">
-          <Link to="/download" aria-current={page === 'download' ? 'page' : undefined}>
-            {/* A 36 button in a 44 target on phones. */}
+          {/* <Link to="/download" aria-current={page === 'download' ? 'page' : undefined}>
             <Button className="relative h-9 before:absolute before:inset-x-0 before:-inset-y-1 md:h-8 md:before:hidden">
               Download
             </Button>
-          </Link>
+          </Link> */}
           <Button
             variant="ghost"
             size="icon"

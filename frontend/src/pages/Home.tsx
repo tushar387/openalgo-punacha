@@ -1,5 +1,5 @@
 import { Footer } from '@/components/layout/Footer'
-import { HomeAi } from '@/components/public/HomeAi'
+// import { HomeAi } from '@/components/public/HomeAi'
 import { HomeDesks } from '@/components/public/HomeDesks'
 import { HomeHero } from '@/components/public/HomeHero'
 import { HomeIntegrations } from '@/components/public/HomeIntegrations'
@@ -13,7 +13,7 @@ export default function Home() {
         <HomeHero />
         <HomeIntegrations />
         <HomeDesks />
-        <HomeAi />
+        {/* <HomeAi /> */}
       </main>
       <Footer />
     </div>

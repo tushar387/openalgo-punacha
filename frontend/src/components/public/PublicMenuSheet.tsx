@@ -1,4 +1,7 @@
-import { Download, Menu } from 'lucide-react'
+import {
+  // Download, 
+  Menu
+} from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { Button } from '@/components/ui/button'
@@ -93,14 +96,14 @@ export function PublicMenuSheet({ page }: { page: PublicPage }) {
         >
           <img src="/logo.png" alt="OpenAlgo" className="size-6" />
           <span className="text-lg leading-7 font-semibold tracking-[-0.02em] font-stretch-[112.5%]">
-            OpenAlgo
+            Bolpu
           </span>
         </div>
         <div className="flex flex-col gap-1 p-2">
           {internal.map((link) => (
             <MenuRow key={link.href} link={link} current={link.page === page} onNavigate={close} />
           ))}
-          <Button asChild size="touch" className="my-1 w-full">
+          {/* <Button asChild size="touch" className="my-1 w-full">
             <Link
               to="/download"
               aria-current={page === 'download' ? 'page' : undefined}
@@ -109,7 +112,7 @@ export function PublicMenuSheet({ page }: { page: PublicPage }) {
               <Download className="size-5" />
               Download
             </Link>
-          </Button>
+          </Button> */}
           {external.map((link) => (
             <MenuRow key={link.href} link={link} current={false} onNavigate={close} />
           ))}

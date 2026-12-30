@@ -1,11 +1,11 @@
 import {
-  BookOpen,
+  // BookOpen,
   CircleHelp,
-  ClipboardList,
-  GraduationCap,
+  // ClipboardList,
+  // GraduationCap,
   House,
   type LucideIcon,
-  MessageCircle,
+  // MessageCircle,
 } from 'lucide-react'
 
 /** The public pages that draw the public header. */
@@ -25,26 +25,26 @@ export interface PublicLink {
 const PUBLIC_LINKS: PublicLink[] = [
   { href: '/', label: 'Home', internal: true, icon: House, page: 'home' },
   { href: '/faq', label: 'FAQ', internal: true, icon: CircleHelp, page: 'faq' },
-  {
-    href: 'https://www.openalgo.in/learn',
-    label: 'Varsity',
-    internal: false,
-    icon: GraduationCap,
-    only: 'home',
-  },
-  {
-    href: 'https://openalgo.in/discord',
-    label: 'Community',
-    internal: false,
-    icon: MessageCircle,
-  },
-  {
-    href: 'https://openalgo.in/roadmap',
-    label: 'Roadmap',
-    internal: false,
-    icon: ClipboardList,
-  },
-  { href: 'https://docs.openalgo.in', label: 'Docs', internal: false, icon: BookOpen },
+  // {
+  //   href: 'https://www.openalgo.in/learn',
+  //   label: 'Varsity',
+  //   internal: false,
+  //   icon: GraduationCap,
+  //   only: 'home',
+  // },
+  // {
+  //   href: 'https://openalgo.in/discord',
+  //   label: 'Community',
+  //   internal: false,
+  //   icon: MessageCircle,
+  // },
+  // {
+  //   href: 'https://openalgo.in/roadmap',
+  //   label: 'Roadmap',
+  //   internal: false,
+  //   icon: ClipboardList,
+  // },
+  // { href: 'https://docs.openalgo.in', label: 'Docs', internal: false, icon: BookOpen },
 ]
 
 export function linksFor(page: PublicPage): PublicLink[] {

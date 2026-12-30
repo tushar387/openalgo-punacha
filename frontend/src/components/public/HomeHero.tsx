@@ -1,11 +1,20 @@
-import { ArrowRight, Download, LogIn } from 'lucide-react'
+import {
+  // ArrowRight, 
+  // Download, 
+  LogIn
+}
+  from 'lucide-react'
 import { Link } from 'react-router'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
-import { DISPLAY, GUTTER, MICRO } from './publicStyles'
+import {
+  DISPLAY,
+  GUTTER,
+  // MICRO 
+} from './publicStyles'
 
 // Open Varsity (openalgo.in/learn) course count, shown in the hero pill.
-const VARSITY_COURSES = 13
+// const VARSITY_COURSES = 13
 
 /**
  * The first section of Home, centred and on its own: the hero copy with
@@ -15,7 +24,7 @@ export function HomeHero() {
   return (
     <section className={cn('pt-16 pb-8 md:pt-24 md:pb-12 xl:pt-28 xl:pb-16', GUTTER)}>
       <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
-        <a
+        {/* <a
           href="https://www.openalgo.in/learn"
           target="_blank"
           rel="noopener noreferrer"
@@ -24,7 +33,7 @@ export function HomeHero() {
           <span className={cn(MICRO, 'basis-full text-foreground sm:basis-auto')}>New Here</span>
           <span>- Learn Free on Open Varsity, {VARSITY_COURSES} Courses</span>
           <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
-        </a>
+        </a> */}
         <h1 className={cn(DISPLAY, 'mb-6')}>
           <span className="block text-foreground">Your Personal</span>
           <span className="block text-text-2">Trading Platform</span>
@@ -43,12 +52,12 @@ export function HomeHero() {
               Login
             </Link>
           </Button>
-          <Button size="touch" variant="outline" asChild>
+          {/* <Button size="touch" variant="outline" asChild>
             <Link to="/download">
               <Download />
               Download
             </Link>
-          </Button>
+          </Button> */}
         </div>
       </div>
     </section>
