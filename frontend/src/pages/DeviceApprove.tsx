@@ -4,7 +4,7 @@ import {
   CircleX,
   Info,
   ShieldAlert,
-  Smartphone,
+  // Smartphone,
   TriangleAlert,
 } from 'lucide-react'
 import { type FormEvent, useCallback, useEffect, useMemo, useRef, useState } from 'react'
@@ -76,12 +76,12 @@ type Phase =
   | { kind: 'unavailable'; reason: SignInUnavailable }
   | { kind: 'enter'; catalogue: Catalogue; error: string | null }
   | {
-      kind: 'request'
-      catalogue: Catalogue
-      request: PendingRequest
-      code: string
-      source: CodeSource
-    }
+    kind: 'request'
+    catalogue: Catalogue
+    request: PendingRequest
+    code: string
+    source: CodeSource
+  }
   | { kind: 'done'; message: string }
   | { kind: 'denied'; message: string }
 
@@ -143,7 +143,7 @@ function Shell({
         head={
           <div className="flex flex-col gap-4 lg:gap-6">
             <div className="flex items-center gap-3 lg:flex-col lg:items-start lg:gap-6">
-              <MarkTile icon={Smartphone} />
+              <MarkTile icon={'phone-01'} />
               {title ?? <PlateTitle as="div">Sign in a device</PlateTitle>}
             </div>
             {plate}

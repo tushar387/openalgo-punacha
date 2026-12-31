@@ -1,4 +1,4 @@
-import { House, LogIn } from 'lucide-react'
+// import { House, LogIn } from 'lucide-react'
 import { Icon } from '@/components/icon/Icon'
 import { Link } from 'react-router'
 // import { QuickLinks } from '@/components/sign-in/QuickLinks'

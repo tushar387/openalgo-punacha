@@ -1,4 +1,5 @@
-import { ArrowLeft, CircleAlert, ExternalLink, Shield, TriangleAlert } from 'lucide-react'
+// import { ArrowLeft, CircleAlert, ExternalLink, Shield, TriangleAlert } from 'lucide-react'
+import { Icon } from '@/components/icon/Icon'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import { fetchCSRFToken } from '@/api/client'
@@ -485,13 +486,14 @@ export default function BrokerTOTP() {
               className="-ml-2.5 h-11 w-fit text-text-2 lg:h-8"
               onClick={() => navigate('/broker')}
             >
-              <ArrowLeft />
+              {/* <ArrowLeft /> */}
+              <Icon iconName='arrow-left' size={23} />
               Back
             </Button>
             <div className="flex flex-col gap-3 lg:gap-4">
               {/* The tile sits before the title on a phone and above it from 1024. */}
               <div className="flex items-center gap-3 lg:flex-col lg:items-start lg:gap-6">
-                <MarkTile icon={Shield} />
+                <MarkTile icon={'shield-01'} />
                 <PlateTitle as="div">{brokerName} Login</PlateTitle>
               </div>
               <p className={LEAD}>Enter your credentials to authenticate with {brokerName}</p>
@@ -503,7 +505,7 @@ export default function BrokerTOTP() {
             {/* Warning Alert if present */}
             {config.warning && (
               <Alert variant="warning">
-                <TriangleAlert />
+                <Icon iconName='alert-triangle' />
                 <AlertDescription>{config.warning}</AlertDescription>
               </Alert>
             )}
@@ -546,7 +548,7 @@ export default function BrokerTOTP() {
                         field.prefix && 'pl-12',
                         // Codes and phone numbers are figures: mono, so each digit sits in its column.
                         (field.inputMode === 'numeric' || field.inputMode === 'tel') &&
-                          'font-mono placeholder:font-sans'
+                        'font-mono placeholder:font-sans'
                       )}
                     />
                   </div>
@@ -556,7 +558,8 @@ export default function BrokerTOTP() {
 
               {error && (
                 <Alert variant="destructive">
-                  <CircleAlert />
+                  {/* <CircleAlert /> */}
+                  <Icon iconName='alert-circle' size={23} />
                   <AlertDescription>{error}</AlertDescription>
                 </Alert>
               )}
@@ -569,7 +572,7 @@ export default function BrokerTOTP() {
                   </>
                 ) : (
                   <>
-                    <Shield />
+                    <Icon iconName='shield-01' size={30} />
                     Authenticate
                   </>
                 )}
@@ -582,10 +585,12 @@ export default function BrokerTOTP() {
               </p>
               <div className="flex flex-wrap items-center gap-x-4 gap-y-0">
                 <Link to="/broker" className={FOOTER_LINK}>
-                  <ArrowLeft aria-hidden="true" className="size-3.5" />
+                  {/* <ArrowLeft aria-hidden="true" className="size-3.5" /> */}
+                  <Icon iconName='arrow-left' size={23} className="size-3.5" aria-hidden={true} />
+
                   Back to Broker Selection
                 </Link>
-                <a
+                {/* <a
                   href="https://docs.openalgo.in"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -593,7 +598,7 @@ export default function BrokerTOTP() {
                 >
                   Documentation
                   <ExternalLink aria-hidden="true" className="size-3.5" />
-                </a>
+                </a> */}
                 <BrokerAuthSignOut className="h-11 md:h-auto" />
               </div>
             </div>

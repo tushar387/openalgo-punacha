@@ -1,4 +1,4 @@
-import { LogOut } from 'lucide-react'
+// import { LogOut } from 'lucide-react'
 import { Icon } from '@/components/icon/Icon'
 import { useState } from 'react'
 import { useNavigate } from 'react-router'

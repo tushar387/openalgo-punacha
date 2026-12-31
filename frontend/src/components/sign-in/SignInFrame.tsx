@@ -1,9 +1,10 @@
-import type { LucideIcon } from 'lucide-react'
+// import type { LucideIcon } from 'lucide-react'
 import type * as React from 'react'
 import { DraftTape } from '@/components/layout/DraftTape'
 import { Footer } from '@/components/layout/Footer'
 import { cn } from '@/lib/utils'
 import { PLATE_TITLE, RULE } from './signInStyles'
+import { Icon } from '@/components/icon/Icon'
 
 /**
  * The frame of the pages before the app opens (Reset Password, Broker
@@ -177,7 +178,7 @@ export function PlateTitle({
 }
 
 /** A 40 tile holding the page's glyph, raised and untinted, before a plate heading. */
-export function MarkTile({ icon: Icon, className }: { icon: LucideIcon; className?: string }) {
+export function MarkTile({ icon, className }: { icon: string; className?: string }) {
   return (
     <div
       aria-hidden="true"
@@ -186,7 +187,7 @@ export function MarkTile({ icon: Icon, className }: { icon: LucideIcon; classNam
         className
       )}
     >
-      <Icon className="size-5" strokeWidth={1.5} />
+      <Icon iconName={icon} className="size-5" strokeWidth={1.5} />
     </div>
   )
 }

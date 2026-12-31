@@ -1,13 +1,13 @@
-import {
-  ArrowLeft,
-  Check,
-  CircleAlert,
-  ExternalLink,
-  Network,
-  Shield,
-  TriangleAlert,
-  X,
-} from 'lucide-react'
+// import {
+//   ArrowLeft,
+//   Check,
+//   CircleAlert,
+//   ExternalLink,
+//   Network,
+//   Shield,
+//   TriangleAlert,
+//   X,
+// } from 'lucide-react'
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { fetchCSRFToken } from '@/api/client'
@@ -22,6 +22,7 @@ import { readJsonReply } from '@/lib/jsonReply'
 import { cn } from '@/lib/utils'
 import { useAuthStore } from '@/stores/authStore'
 import { showToast } from '@/utils/toast'
+import { Icon } from '@/components/icon/Icon'
 
 const DASHBOARD_URL = 'https://tradeapi.samco.in/app/login'
 
@@ -111,7 +112,7 @@ export default function SamcoAuth() {
           <div className="flex flex-col gap-3 lg:gap-4">
             {/* The tile sits before the title on a phone and above it from 1024. */}
             <div className="flex items-center gap-3 lg:flex-col lg:items-start lg:gap-6">
-              <MarkTile icon={Shield} />
+              <MarkTile icon={'shield-01'} />
               <PlateTitle as="div">Connect to Samco</PlateTitle>
             </div>
             <p className={LEAD}>
@@ -128,13 +129,15 @@ export default function SamcoAuth() {
             <Button asChild variant="outline" className={cn(ACTION, 'w-full')}>
               <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer">
                 Open Samco Web Dashboard
-                <ExternalLink />
+                {/* <ExternalLink /> */}
+                <Icon iconName='link-external-01' />
               </a>
             </Button>
 
             {error && (
               <Alert variant="destructive">
-                <CircleAlert />
+                {/* <CircleAlert /> */}
+                <Icon iconName='alert-circle' />
                 <AlertDescription>{error}</AlertDescription>
               </Alert>
             )}
@@ -158,7 +161,8 @@ export default function SamcoAuth() {
 
             {connected && (
               <Alert>
-                <Check />
+                {/* <Check /> */}
+                <Icon iconName='check-circle' />
                 <AlertDescription>
                   Session token generated. It stays valid until 08:00 IST tomorrow.
                 </AlertDescription>
@@ -175,16 +179,19 @@ export default function SamcoAuth() {
             {ipStatus && (
               <div className="flex flex-col gap-3 rounded-md border border-line p-4">
                 <div className="flex items-center gap-2 text-sm leading-5 font-medium text-foreground">
-                  <Network aria-hidden="true" className="size-4 text-text-2" />
+                  {/* <Network aria-hidden="true" className="size-4 text-text-2" /> */}
+                  <Icon iconName='share-07' aria-hidden="true" className="size-4 text-text-2" />
                   Static IP
                   {ipStatus.matches ? (
                     <span className="ml-auto flex items-center gap-1 text-profit">
-                      <Check aria-hidden="true" className="size-4" />
+                      {/* <Check aria-hidden="true" className="size-4" /> */}
+                      <Icon iconName='check-circle' aria-hidden="true" className="size-4" />
                       {ipStatus.matched_as}
                     </span>
                   ) : (
                     <span className="ml-auto flex items-center gap-1 text-loss">
-                      <X aria-hidden="true" className="size-4" />
+                      {/* <X aria-hidden="true" className="size-4" /> */}
+                      <Icon iconName='x-close' aria-hidden="true" className="size-4" />
                       Not registered
                     </span>
                   )}
@@ -202,7 +209,8 @@ export default function SamcoAuth() {
 
                 {!ipStatus.matches && (
                   <Alert variant="destructive">
-                    <TriangleAlert />
+                    {/* <TriangleAlert /> */}
+                    <Icon iconName='alert-triangle' />
                     <AlertDescription>
                       Order APIs will reject this host. Register {ipStatus.src_ip || 'this IP'}{' '}
                       under Static IPs in the dashboard. SEBI allows one IP change every 7 days.
@@ -225,7 +233,7 @@ export default function SamcoAuth() {
 
             <Button asChild variant="ghost" className={cn(ACTION, 'w-full text-text-2')}>
               <Link to="/broker">
-                <ArrowLeft />
+                <Icon iconName='arrow-left' />
                 Back to brokers
               </Link>
             </Button>
