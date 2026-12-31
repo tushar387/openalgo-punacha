@@ -1,11 +1,12 @@
-import {
-  // ArrowRight, 
-  // Download, 
-  LogIn
-}
-  from 'lucide-react'
+// import {
+// ArrowRight, 
+// Download, 
+//  LogIn
+// }
+//   from 'lucide-react'
 import { Link } from 'react-router'
 import { Button } from '@/components/ui/button'
+import { Icon } from '@/components/icon/Icon'
 import { cn } from '@/lib/utils'
 import {
   DISPLAY,
@@ -48,7 +49,7 @@ export function HomeHero() {
         <div className="grid w-full grid-cols-2 gap-3 sm:flex sm:w-auto sm:justify-center">
           <Button size="touch" asChild>
             <Link to="/login">
-              <LogIn />
+              <Icon iconName='log-in-01' size={23} stroke='#172033' />
               Login
             </Link>
           </Button>

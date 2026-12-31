@@ -3,9 +3,10 @@
  * menu of the alert channels set up now, each ticked when chosen.
  */
 
-import { Send } from 'lucide-react'
+// import { Send } from 'lucide-react'
 import type { ReportChannel } from '@/api/agent'
 import { Button } from '@/components/ui/button'
+import { Icon } from '@/components/icon/Icon'
 import {
   DropdownMenu,
   DropdownMenuCheckboxItem,
@@ -40,7 +41,9 @@ export function AlsoSendMenu({ subject, chosen, setUp, onToggle }: AlsoSendMenuP
           aria-label={`Also send to: ${subject}`}
           title={alsoSentLine(chosen) || 'Also send to'}
         >
-          <Send className="h-3.5 w-3.5" aria-hidden />
+          {/* <Send className="h-3.5 w-3.5" aria-hidden /> */}
+          <Icon iconName='send-01' size={23} stroke='#172033' />
+
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end">

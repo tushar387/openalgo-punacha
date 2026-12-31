@@ -1,4 +1,5 @@
 import { LogOut } from 'lucide-react'
+import { Icon } from '@/components/icon/Icon'
 import { useState } from 'react'
 import { useNavigate } from 'react-router'
 import { authApi } from '@/api/auth'
@@ -69,7 +70,8 @@ export function BrokerAuthSignOut({ className }: { className?: string }) {
           className
         )}
       >
-        <LogOut aria-hidden="true" className="size-3.5 shrink-0" />
+        {/* <LogOut aria-hidden="true" className="size-3.5 shrink-0" /> */}
+        <Icon iconName='log-out-01' size={10} className="size-3.5 shrink-0"/>
         {isSigningOut ? 'Signing out...' : 'Sign out'}
       </button>
       <LogoutConfirmDialog

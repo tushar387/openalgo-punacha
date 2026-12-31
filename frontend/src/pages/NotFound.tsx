@@ -1,6 +1,7 @@
 import { House, LogIn } from 'lucide-react'
+import { Icon } from '@/components/icon/Icon'
 import { Link } from 'react-router'
-import { QuickLinks } from '@/components/sign-in/QuickLinks'
+// import { QuickLinks } from '@/components/sign-in/QuickLinks'
 import { SignInFrame, SignInSplit } from '@/components/sign-in/SignInFrame'
 import { ACTION, LEAD, STATUS_CODE, STATUS_TITLE } from '@/components/sign-in/signInStyles'
 import { Button } from '@/components/ui/button'
@@ -29,20 +30,21 @@ export default function NotFound() {
             <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
               <Button className={ACTION} asChild>
                 <Link to="/">
-                  <House />
+                  {/* <House /> */}
+                  <Icon iconName='home-05' />
                   Back to Home
                 </Link>
               </Button>
 
               <Button variant="outline" className={ACTION} asChild>
                 <Link to="/login">
-                  <LogIn />
+                  <Icon iconName='log-in-01' size={16} />
                   Login
                 </Link>
               </Button>
             </div>
 
-            <QuickLinks />
+            {/* <QuickLinks /> */}
           </div>
         }
       />

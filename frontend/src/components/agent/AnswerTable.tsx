@@ -1,4 +1,5 @@
-import { Download } from 'lucide-react'
+// import { Download } from 'lucide-react'
+import { Icon } from '@/components/icon/Icon'
 import {
   type ComponentProps,
   createContext,
@@ -98,7 +99,8 @@ function TableTools({ model, links }: { model: AnswerTableModel; links: readonly
           aria-label="Download the table as CSV"
           className="h-6 gap-1.5 px-2 text-[11px] text-muted-foreground hover:text-foreground"
         >
-          <Download className="h-3 w-3" aria-hidden />
+          {/* <Download className="h-3 w-3" aria-hidden /> */}
+          <Icon iconName='cpu-chip-01' size={23} stroke='#172033' />
           CSV
         </Button>
       </div>

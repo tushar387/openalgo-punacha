@@ -20,7 +20,8 @@
  */
 
 import { useQuery } from '@tanstack/react-query'
-import { ArrowRight, Bot } from 'lucide-react'
+// import { ArrowRight, Bot } from 'lucide-react'
+import { Icon } from '@/components/icon/Icon'
 import { Link } from 'react-router'
 import { agentQueryKeys, getStatus } from '@/api/agent'
 import { Button } from '@/components/ui/button'
@@ -84,7 +85,8 @@ export function AgentSetupGate({ compact = false, reason, className }: AgentSetu
       )}
     >
       <div className="rounded-xl border bg-muted/40 p-3">
-        <Bot className={cn('text-muted-foreground', compact ? 'h-6 w-6' : 'h-8 w-8')} aria-hidden />
+        {/* <Bot className={cn('text-muted-foreground', compact ? 'h-6 w-6' : 'h-8 w-8')} aria-hidden /> */}
+        <Icon iconName='cpu-chip-01' size={23} stroke='#172033' />
       </div>
       <h2 className={cn('font-semibold tracking-tight', compact ? 'text-base' : 'text-2xl')}>
         Set up your agent
@@ -101,7 +103,8 @@ export function AgentSetupGate({ compact = false, reason, className }: AgentSetu
       <Button asChild size={compact ? 'sm' : 'default'}>
         <Link to="/agent/config">
           Configure the agent
-          <ArrowRight className={compact ? 'h-3.5 w-3.5' : 'h-4 w-4'} aria-hidden />
+          {/* <ArrowRight className={compact ? 'h-3.5 w-3.5' : 'h-4 w-4'} aria-hidden /> */}
+          <Icon iconName='arrow-right' size={23} stroke='#172033' />
         </Link>
       </Button>
     </div>

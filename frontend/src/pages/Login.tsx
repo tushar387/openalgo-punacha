@@ -1,14 +1,15 @@
 import {
   ArrowLeft,
   CircleAlert,
-  Eye,
-  EyeOff,
+  // Eye,
+  // EyeOff,
   // Github,
   // Info,
-  LogIn,
+  // LogIn,
   // MessageCircle,
   ShieldCheck,
 } from 'lucide-react'
+import { Icon } from '@/components/icon/Icon'
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { CentredSignInFrame, PlateTitle } from '@/components/sign-in/SignInFrame'
@@ -294,7 +295,7 @@ export default function Login() {
                       onClick={() => setShowPassword(!showPassword)}
                       aria-label={showPassword ? 'Hide password' : 'Show password'}
                     >
-                      {showPassword ? <EyeOff /> : <Eye />}
+                      {showPassword ? <Icon iconName='eye-off' size={23} stroke='' /> : <Icon iconName='eye' size={23} stroke='' />}
                     </Button>
                   </div>
                   <div className="text-right">
@@ -322,7 +323,7 @@ export default function Login() {
                     </>
                   ) : (
                     <>
-                      <LogIn />
+                      <Icon iconName='log-in-02' stroke='#172033' size={23} />
                       Sign in
                     </>
                   )}

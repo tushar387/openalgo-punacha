@@ -1,10 +1,11 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
-import {
-  // BookOpen, 
-  Info,
-  Search,
-  Settings
-} from 'lucide-react'
+// import {
+//   BookOpen, 
+//   Info,
+//   Search,
+//   Settings
+// } from 'lucide-react'
+import { Icon } from '@/components/icon/Icon'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router'
 import {
@@ -271,7 +272,8 @@ export default function BrokerSelect() {
           <div className="grid shrink-0 grid-cols-2 items-center gap-2 md:flex md:gap-3">
             <Button asChild variant="outline" className={cn(CONTROL, 'col-span-2')}>
               <Link to={BROKER_SETUP_PATH}>
-                <Settings />
+                {/* <Settings /> */}
+                <Icon iconName='settings-01' size={23} stroke='#ffffff' />
                 Broker Configuration
               </Link>
             </Button>
@@ -297,10 +299,11 @@ export default function BrokerSelect() {
         )}
 
         <div className="relative w-full md:max-w-sm">
-          <Search
+          {/* <Search
             aria-hidden="true"
             className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-text-3"
-          />
+          /> */}
+          <Icon iconName='search-lg' size={23} stroke='#ffffff' className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-text-3" />
           <Input
             aria-label="Search brokers"
             placeholder="Search brokers"
@@ -348,7 +351,8 @@ export default function BrokerSelect() {
                 <div className="mt-auto flex flex-col gap-3">
                   {note && (broker.configured || broker.active) && (
                     <p className="flex gap-2 text-xs leading-4 text-warning">
-                      <Info aria-hidden="true" className="size-4 shrink-0" />
+                      {/* <Info aria-hidden="true" className="size-4 shrink-0" /> */}
+                      <Icon iconName='annotation-info' size={23} stroke='#ffffff' />
                       {note}
                     </p>
                   )}

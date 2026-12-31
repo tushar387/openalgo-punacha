@@ -6,7 +6,7 @@ interface IconProps extends SVGProps<SVGSVGElement> {
     size?: string | number;
 }
 
-const Icon = ({
+function Icon({
     iconName,
     className = "",
     strokeWidth,
@@ -15,7 +15,7 @@ const Icon = ({
     width,
     height,
     ...restProps
-}: IconProps) => {
+}: IconProps) {
     const finalWidth = width || size || "16";
     const finalHeight = height || size || "16";
 
@@ -33,4 +33,4 @@ const Icon = ({
 
 
 
-export default Icon;
+export { Icon };
